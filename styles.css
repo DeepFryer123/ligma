@@ -1,0 +1,22 @@
+html,body {
+  height: 100%;
+  margin: 0;
+  background: #020617; /* deep dark */
+  overflow: hidden;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #cfecff;
+}
+#ui {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  z-index: 10;
+  background: rgba(0,0,0,0.3);
+  padding: 8px 12px;
+  border-radius: 8px;
+  backdrop-filter: blur(4px);
+}
+#canvas-container {
+  width: 100%;
+  height: 100%;
+}
